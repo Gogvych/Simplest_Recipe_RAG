@@ -1,0 +1,11 @@
+# Virtual environment
+.venv/
+venv/
+
+# Editor and OS files
+.DS_Store
+*.pyc
+
+# Private data
+.env
+secrets.txt
